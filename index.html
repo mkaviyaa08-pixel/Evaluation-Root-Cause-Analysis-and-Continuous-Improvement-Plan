@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 4 | Quality Improvement Report</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">QC<span>+</span></div>
+        <p class="subtitle">QUALITY CONTROL</p>
+
+        <nav>
+            <a href="#dashboard">⌂ Dashboard</a>
+            <a href="#problem">⚠ Problem Identification</a>
+            <a href="#analysis">🔍 Root Cause Analysis</a>
+            <a href="#failure">⚙ Failure Modes</a>
+            <a href="#actions">✓ Corrective Actions</a>
+            <a href="#improvement">📈 Improvement Plan</a>
+            <a href="#conclusion">📋 Conclusion</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>WEEK 04</p>
+            <h3>Final Evaluation</h3>
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="small-text">QUALITY CONTROL / WEEK 04</p>
+                <h2>Evaluation & Continuous Improvement</h2>
+            </div>
+            <div class="badge">● Final Report</div>
+        </header>
+
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <div class="hero">
+                <div>
+                    <span class="tag">WEEK 04 PROJECT</span>
+                    <h1>Root Cause Analysis &<br>Continuous Improvement</h1>
+
+                    <p>
+                        Identifying quality issues, finding their root causes,
+                        and developing effective improvement strategies
+                        for electronic hardware production.
+                    </p>
+
+                    <a href="#analysis" class="hero-btn">Explore Analysis →</a>
+                </div>
+
+                <div class="hero-icon">⚙</div>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card purple">
+                    <p>Quality Issues</p>
+                    <h2>04</h2>
+                    <span>Identified failure types</span>
+                </div>
+
+                <div class="stat-card pink">
+                    <p>Root Causes</p>
+                    <h2>05</h2>
+                    <span>Possible contributing causes</span>
+                </div>
+
+                <div class="stat-card blue">
+                    <p>Action Plans</p>
+                    <h2>06</h2>
+                    <span>Improvement activities</span>
+                </div>
+
+                <div class="stat-card green">
+                    <p>Target Quality</p>
+                    <h2>98%</h2>
+                    <span>Proposed quality target</span>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Problem Identification -->
+        <section id="problem" class="section">
+
+            <div class="section-heading">
+                <span>01 / IDENTIFICATION</span>
+                <h2>Problem Identification</h2>
+                <p>Understanding the quality problem in electronic hardware production.</p>
+            </div>
+
+            <div class="content-card problem-card">
+                <div class="problem-icon">⚠️</div>
+
+                <div>
+                    <h3>PCB Overheating Issue</h3>
+
+                    <p>
+                        A hypothetical quality issue has been identified
+                        during electronic circuit board production.
+                        Some Printed Circuit Boards (PCBs) show abnormal
+                        temperature rise during testing.
+                    </p>
+
+                    <p>
+                        This issue may be caused by poor soldering,
+                        incorrect component placement, insufficient
+                        thermal management, or improper inspection.
+                        If not corrected, it may affect product
+                        performance and reliability.
+                    </p>
+
+                    <span class="issue-label">Problem Status: Under Investigation</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- Root Cause Analysis -->
+        <section id="analysis" class="section">
+
+            <div class="section-heading">
+                <span>02 / INVESTIGATION</span>
+                <h2>Root Cause Analysis – 5 Whys</h2>
+                <p>Finding the possible root cause by asking why repeatedly.</p>
+            </div>
+
+            <div class="why-container">
+
+                <div class="why-card">
+                    <div class="why-number">WHY 01</div>
+                    <h3>Why is the PCB overheating?</h3>
+                    <p>Because some electronic components generate excessive heat.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-number">WHY 02</div>
+                    <h3>Why is excessive heat generated?</h3>
+                    <p>Because some components are not properly connected.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-number">WHY 03</div>
+                    <h3>Why are connections improper?</h3>
+                    <p>Because soldering quality is inconsistent.</p>
+                </div>
+
+                <div class="why-card">
+                    <div class="why-number">WHY 04</div>
+                    <h3>Why is soldering inconsistent?</h3>
+                    <p>Because soldering temperature and process settings are not properly controlled.</p>
+                </div>
+
+                <div class="why-card final-why">
+                    <div class="why-number">WHY 05</div>
+                    <h3>Why are process settings not controlled?</h3>
+                    <p>Because regular equipment calibration and process monitoring are insufficient.</p>
+                    <strong>Possible Root Cause Identified</strong>
+                </div>
+
+            </div>
+
+            <div class="root-result">
+                <h3>🎯 Identified Possible Root Cause</h3>
+                <p>
+                    Inadequate soldering process control and insufficient
+                    equipment calibration may be contributing to PCB overheating.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Fishbone Analysis -->
+        <section class="section">
+
+            <div class="section-heading">
+                <span>03 / CAUSE ANALYSIS</span>
+                <h2>Fishbone Analysis</h2>
+                <p>Examining different factors that may contribute to the problem.</p>
+            </div>
+
+            <div class="fishbone-grid">
+
+                <div class="fish-card">
+                    <div class="fish-icon">👨‍🔧</div>
+                    <h3>Manpower</h3>
+                    <p>Insufficient operator training</p>
+                </div>
+
+                <div class="fish-card">
+                    <div class="fish-icon">⚙️</div>
+                    <h3>Machine</h3>
+                    <p>Incorrect soldering equipment settings</p>
+                </div>
+
+                <div class="fish-card">
+                    <div class="fish-icon">🔩</div>
+                    <h3>Material</h3>
+                    <p>Low-quality electronic components</p>
+                </div>
+
+                <div class="fish-card">
+                    <div class="fish-icon">📏</div>
+                    <h3>Measurement</h3>
+                    <p>Improper temperature monitoring</p>
+                </div>
+
+                <div class="fish-card">
+                    <div class="fish-icon">🏭</div>
+                    <h3>Method</h3>
+                    <p>Unstandardized soldering procedure</p>
+                </div>
+
+                <div class="fish-card">
+                    <div class="fish-icon">🌡️</div>
+                    <h3>Environment</h3>
+                    <p>Insufficient cooling conditions</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Failure Modes -->
+        <section id="failure" class="section">
+
+            <div class="section-heading">
+                <span>04 / RISK EVALUATION</span>
+                <h2>Potential Failure Modes</h2>
+                <p>Possible failures and preventive measures in electronic production.</p>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Failure Mode</th>
+                            <th>Possible Cause</th>
+                            <th>Effect</th>
+                            <th>Preventive Measure</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>PCB Overheating</td>
+                            <td>Improper soldering</td>
+                            <td>Component damage</td>
+                            <td>Temperature monitoring</td>
+                        </tr>
+
+                        <tr>
+                            <td>Loose Connection</td>
+                            <td>Poor solder joints</td>
+                            <td>Circuit interruption</td>
+                            <td>Visual inspection</td>
+                        </tr>
+
+                        <tr>
+                            <td>Component Failure</td>
+                            <td>Low-quality materials</td>
+                            <td>Product malfunction</td>
+                            <td>Component testing</td>
+                        </tr>
+
+                        <tr>
+                            <td>Incorrect Output</td>
+                            <td>Improper calibration</td>
+                            <td>Performance issues</td>
+                            <td>Regular calibration</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Corrective Actions -->
+        <section id="actions" class="section">
+
+            <div class="section-heading">
+                <span>05 / ACTION PLAN</span>
+                <h2>Corrective & Preventive Actions</h2>
+                <p>Actions to solve existing problems and prevent future failures.</p>
+            </div>
+
+            <div class="action-grid">
+
+                <div class="action-card">
+                    <span class="action-number">01</span>
+                    <h3>Equipment Calibration</h3>
+                    <p>Perform regular calibration of soldering equipment and testing instruments.</p>
+                    <span class="action-type">Corrective / Preventive</span>
+                </div>
+
+                <div class="action-card">
+                    <span class="action-number">02</span>
+                    <h3>Operator Training</h3>
+                    <p>Provide proper training on soldering techniques and quality procedures.</p>
+                    <span class="action-type">Preventive</span>
+                </div>
+
+                <div class="action-card">
+                    <span class="action-number">03</span>
+                    <h3>Temperature Monitoring</h3>
+                    <p>Monitor PCB temperature during testing to identify overheating early.</p>
+                    <span class="action-type">Preventive</span>
+                </div>
+
+                <div class="action-card">
+                    <span class="action-number">04</span>
+                    <h3>Quality Inspection</h3>
+                    <p>Inspect solder joints and component connections before final approval.</p>
+                    <span class="action-type">Corrective</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Improvement Plan -->
+        <section id="improvement" class="section">
+
+            <div class="section-heading">
+                <span>06 / CONTINUOUS IMPROVEMENT</span>
+                <h2>Continuous Improvement Plan</h2>
+                <p>Long-term activities to improve product quality and reliability.</p>
+            </div>
+
+            <div class="chart-grid">
+
+                <div class="chart-card">
+                    <h3>Proposed Quality Improvement</h3>
+                    <canvas id="qualityChart"></canvas>
+                </div>
+
+                <div class="chart-card">
+                    <h3>Improvement Activity Distribution</h3>
+                    <canvas id="actionChart"></canvas>
+                </div>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">1</div>
+                    <div>
+                        <h3>Week 1 – Problem Identification</h3>
+                        <p>Identify PCB overheating issues and collect inspection data.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">2</div>
+                    <div>
+                        <h3>Week 2 – Root Cause Investigation</h3>
+                        <p>Apply 5 Whys and Fishbone Analysis to identify possible causes.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">3</div>
+                    <div>
+                        <h3>Week 3 – Corrective Actions</h3>
+                        <p>Improve soldering procedures, calibration, and operator training.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot">4</div>
+                    <div>
+                        <h3>Week 4 – Evaluation</h3>
+                        <p>Review inspection results and monitor the effectiveness of improvements.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="improvement-note">
+                <h3>♻ Continuous Improvement Cycle</h3>
+                <p>
+                    Plan → Do → Check → Act (PDCA). This cycle helps
+                    identify problems, implement solutions, evaluate results,
+                    and maintain continuous quality improvement.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Conclusion -->
+        <section id="conclusion" class="section">
+
+            <div class="conclusion-card">
+                <span>FINAL EVALUATION</span>
+                <h2>Project Conclusion</h2>
+
+                <p>
+                    This Week 4 quality control project focuses on identifying
+                    PCB overheating issues, investigating possible root causes,
+                    and developing corrective and preventive measures.
+                    The 5 Whys and Fishbone Analysis methods help organize
+                    the investigation. Regular equipment calibration,
+                    operator training, temperature monitoring, and proper
+                    inspection are recommended to improve product reliability.
+                    The PDCA approach supports long-term quality improvement
+                    and helps reduce future production defects.
+                </p>
+
+                <div class="conclusion-tag">
+                    QUALITY • RELIABILITY • CONTINUOUS IMPROVEMENT
+                </div>
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>© 2026 Quality Control Project | Week 04</p>
+            <p>Root Cause Analysis & Continuous Improvement</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
